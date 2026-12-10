@@ -1,6 +1,5 @@
 /dts-v1/;
 /plugin/;
-
 #include "fuxi-audio-mtp.dtsi"
  / {
 	model = "Qualcomm Technologies, Inc. 8550 fuxi";

@@ -13,6 +13,7 @@
 				pins = "gpio99";
 			};
 		};
+
 		cirrus_irq_default_1: cirrus_irq_default_1 {
 			config {
 				bias-pull-up;
@@ -26,6 +27,7 @@
 			};
 		};
 	};
+
 	cirrus_reset_default_0: cirrus_reset_default_0 {
 		config {
 			bias-disable;
@@ -38,6 +40,7 @@
 			pins = "gpio183";
 		};
 	};
+
 	cirrus_reset_default_1: cirrus_reset_default_1 {
 		config {
 			bias-disable;

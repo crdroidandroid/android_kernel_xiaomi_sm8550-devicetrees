@@ -9,11 +9,6 @@
 #include <dt-bindings/clock/qcom,rpmh.h>
 
 &soc {
-	xiaomi_touch {
-		compatible = "xiaomi-touch";
-		status = "ok";
-		touch,name = "xiaomi-touch";
-	};
 	fingerprint_goodix {
 		compatible = "goodix,fingerprint";
 		l11c_vdd-supply = <&L9B>;
@@ -92,18 +87,20 @@
 		};
 	};
 
-rcv_gpio_high: rcv_gpio_high {
+	rcv_gpio_high: rcv_gpio_high {
 		config {
 			bias-pull-up;
 			drive-strength = <2>;
 			output-high;
 			pins = "gpio68";
 		};
+
 		mux {
 			function = "gpio";
 			pins = "gpio68";
 		};
 	};
+
 	rcv_gpio_low: rcv_gpio_low {
 		config {
 			bias-disable;
@@ -111,6 +108,7 @@ rcv_gpio_high: rcv_gpio_high {
 			output-low;
 			pins = "gpio68";
 		};
+
 		mux {
 			function = "gpio";
 			pins = "gpio68";

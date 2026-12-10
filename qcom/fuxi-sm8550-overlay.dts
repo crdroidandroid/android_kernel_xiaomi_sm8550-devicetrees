@@ -1,8 +1,6 @@
 /dts-v1/;
 /plugin/;
-
 #include "fuxi-sm8550.dtsi"
-
 / {
 	model = "Qualcomm Technologies, Inc. 8550 fuxi";
 	compatible = "qcom,kalama-mtp", "qcom,kalama", "qcom,mtp";
